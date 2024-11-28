@@ -1,4 +1,4 @@
-**Welcome to the SmARTR-Networks wiki!**
+**Welcome to the SmARTR-Networks Wiki!**
 
 ![SmARTR_GIF_ADJ](https://github.com/user-attachments/assets/4f82c9cc-06e3-4640-98c7-0b78a137b818)
 
