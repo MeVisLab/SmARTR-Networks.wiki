@@ -56,10 +56,25 @@ The SmARTR_Advanced_Multi-Volume network is a modified version of the SmARTR_Nes
 ________________________________________
 For detailed instructions, please refer to the [step-by-step guide](https://www.biorxiv.org/content/biorxiv/early/2024/07/05/2024.07.03.601651/DC1/embed/media-1.pdf?download=true) provided as Supplemental Data of the article.
 ________________________________________
-Visual Examples
-To showcase the capabilities of the SmARTR pipeline powered by the MeVis path tracer, here are some examples of photorealistic 3D renderings generated using our networks:a
-________________________________________
-Contribute
+**Visual Examples**
+
+To showcase the capabilities of the SmARTR pipeline powered by the MeVis path tracer, here are some examples of photorealistic 3D renderings generated using our networks:
+
+
+![MeVisLab_Web_Panel_1 copy](https://github.com/user-attachments/assets/95739f70-39ff-4787-9bca-eac37b5f1c85)
+
+***
+![MeVisLab_Web_Panel_2 copy](https://github.com/user-attachments/assets/330a9800-d633-45dc-89f3-8ba5d389986b)
+
+***
+![MeVisLab_Web_Panel_3 copy](https://github.com/user-attachments/assets/028076e9-a54a-4e79-ac12-56f0fe44e694)
+
+***
+![MeVisLab_Web_Panel_4 copy](https://github.com/user-attachments/assets/ed48cebd-8265-4c9b-8e00-a13102015dbe)
+
+___________________________
+**Contribute**
+
 We welcome contributions from the community! Feel free to:
 •	Modify networks: Adapt networks to new use cases and share your enhancements.
 •	Report issues: Submit bug reports or feature requests.
@@ -69,6 +84,6 @@ For questions, support, or to share your experiences, please open an issue in th
 ***
 
 
-Let's make the SmARTR Pipeline community grow together! With our comprehensive networks integrating all steps from data loading to final image production, advanced 3D visualization has never been more accessible.
+Let's make the SmARTR Pipeline community grow together! With our comprehensive networks exploiting the full power of MeVisLab visualization framework and integrating all steps from data loading to final image production, advanced 3D visualization has never been more accessible.
 
 ***
