@@ -4,7 +4,7 @@
 
 **The SmARTR Pipeline and networks**
 
-Introduction
+**Introduction**
 
 Welcome to the Small Animal Realistic Three-dimensional Rendering Pipeline (SmARTR) GitHub repository! The SmARTR Pipeline is a comprehensive multi-step workflow that guides users through sample preparation, imaging and visualization procedures. This project hosts a collection of comprehensive MeVisLab network files—referred to as SmARTR networks—designed to leverage the extraordinary capabilities of the MeVis path tracer in generating photorealistic renderings of 3D data. These networks integrate all steps from sample loading to rendering, volume modification, and the final processes required to produce high definition 2D images of your samples.
 To assist users in implementing and utilizing the SmARTR visualization framework, a step-by-step guide is provided as the Supplemental Data of our article. This guide details the implementation and use of the different SmARTR networks. While network files are already available in this GitHub repository, the scan and mask files plus fully pre-configured networks designed to replicate the visualizations described in the various sections of the guide have been uploaded to Zenodo  (https://doi.org/10.5281/zenodo.12508131).
