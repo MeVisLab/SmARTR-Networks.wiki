@@ -12,7 +12,7 @@ Although our primary focus has been on small animal microCT scanning, the pipeli
 ________________________________________
 **The SmARTR networks**
 
-The SmARTR networks integrate every step necessary for high-quality renderings and, though each network is designed with a particular scenario in mind, their applications are broad. As a general overview of the possibilities offered by each network, please have a look at Figure 2 in the article.
+The SmARTR networks integrate every step necessary for high-quality renderings and, though each network is designed with a particular scenario in mind, their applications are broad. As a general overview of the possibilities offered by each network, please have a look at **Figure 2** in the article.
 ***
 
 
